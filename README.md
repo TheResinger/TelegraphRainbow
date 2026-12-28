@@ -9,19 +9,19 @@ allies' keep their normal colors.
 ## Install
 
 1. Download this repository (**Code > Download ZIP**) and unpack it.
-2. Rename the unpacked folder to `TelegraphRainbow`. `toc.xml` must be directly inside it, not in another folder.
+2. Rename the unpacked folder from `TelegraphRainbow-main` to `TelegraphRainbow`. `toc.xml` must be directly inside it, not in another folder.
 3. Move it to `%APPDATA%\NCSOFT\WildStar\Addons`. Create the `Addons` folder if it isn't there.
 4. Start the game, or type `/reloadui` if it is already running.
 
-Or with git, which names the folder for you (Command Prompt):
+Or with git (Command Prompt):
 
 ```bat
-git clone https://github.com/TheResinger/TelegraphRainbows.git "%APPDATA%\NCSOFT\WildStar\Addons\TelegraphRainbow"
+git clone https://github.com/TheResinger/TelegraphRainbow.git "%APPDATA%\NCSOFT\WildStar\Addons\TelegraphRainbow"
 ```
 
 ## Use
 
-Type `/telerainbow` to open the settings.
+Type `/telr` or `/telerainbow` to open the settings.
 
 - **List on the left:** click a type of telegraph to edit its style. Its switch turns that type on or off.
 - **Tabs:** the style of that type.
@@ -34,9 +34,11 @@ Type `/telerainbow` to open the settings.
 
 | Command | What it does |
 |---------|--------------|
-| `/telerainbow` | Opens or closes the settings |
-| `/telerainbow on` or `off` | Turns the addon on or off |
-| `/telerainbow speed <seconds>` | Sets the cycle time, from 2 to 60 |
+| `/telr` | Opens or closes the settings |
+| `/telr on` or `/telr off` | Turns the addon on or off |
+| `/telr speed <seconds>` | Sets the cycle time, from 2 to 60 |
+
+`/telerainbow` is the same command with its full name, so `/telerainbow on` and the rest work too.
 
 ## Your own telegraph colors
 

@@ -13,6 +13,7 @@
 --   /telerainbow              opens or closes the settings window
 --   /telerainbow on | off
 --   /telerainbow speed <n>    seconds for one cycle (2 to 60)
+--   /telr                     the same command, shorter
 -----------------------------------------------------------------------------------------------
 
 require "Apollo"
@@ -176,6 +177,7 @@ function TelegraphRainbow:OnLoad()
 	-- Here, as a file is looked for in the folder of the addon that is running.
 	self.xmlDoc = XmlDoc.CreateFromFile("TelegraphRainbow.xml")
 	Apollo.RegisterSlashCommand("telerainbow", "OnSlashCommand", self)
+	Apollo.RegisterSlashCommand("telr", "OnSlashCommand", self)
 	Apollo.RegisterEventHandler("InterfaceMenuListHasLoaded", "OnInterfaceMenuListHasLoaded", self)
 	Apollo.RegisterEventHandler("TelegraphRainbow_Toggle", "ToggleSettings", self)
 	-- The first tick comes after OnRestore, so the saved settings are known by then.
@@ -737,7 +739,7 @@ function TelegraphRainbow:OnColorChanged(wndHandler, wndControl, crNewColor)
 end
 
 -----------------------------------------------------------------------------------------------
--- /telerainbow
+-- /telerainbow and /telr
 -----------------------------------------------------------------------------------------------
 
 function TelegraphRainbow:OnSlashCommand(strCommand, strArgs)
@@ -755,7 +757,7 @@ function TelegraphRainbow:OnSlashCommand(strCommand, strArgs)
 	elseif strVerb == "speed" then
 		Print("TelegraphRainbow: one cycle takes " .. self.tSettings.nCycle .. " s. /telerainbow speed <2-60> changes it.")
 	else
-		Print("TelegraphRainbow: /telerainbow opens the settings. Also: on, off, speed <seconds>")
+		Print("TelegraphRainbow: /telerainbow or /telr opens the settings. Also: on, off, speed <seconds>")
 	end
 end
 
