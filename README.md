@@ -48,10 +48,10 @@ game's options while the addon runs, the addon turns itself off and keeps your c
 
 ## Install
 
-1. Download this repository with **Code > Download ZIP** and unpack it.
-2. Rename the unpacked folder from `TelegraphRainbow-main` to `TelegraphRainbow`. `toc.xml` must be directly inside it.
-3. Put the folder in `%APPDATA%\NCSOFT\WildStar\Addons`. Create the `Addons` folder if it is not there.
-4. Start the game, or type `/reloadui` if it is already running.
+1. Download the `TelegraphRainbow` ZIP from the
+   [latest release](https://github.com/TheResinger/TelegraphRainbow/releases/latest) and unpack it.
+2. Put the `TelegraphRainbow` folder in `%APPDATA%\NCSOFT\WildStar\Addons`. Create the `Addons` folder if it is not there.
+3. Start the game, or type `/reloadui` if it is already running.
 
 You can also install it with git from the Command Prompt:
 
