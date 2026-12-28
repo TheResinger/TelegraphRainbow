@@ -12,7 +12,7 @@
 --
 --   /telerainbow              opens or closes the settings window
 --   /telerainbow on | off
---   /telerainbow speed <n>    seconds for one cycle (0.25 to 10)
+--   /telerainbow speed <n>    seconds for one cycle (0.5 to 10)
 --   /telr                     the same command, shorter
 -----------------------------------------------------------------------------------------------
 
@@ -24,7 +24,7 @@ require "Window"
 local TelegraphRainbow = {}
 
 local knUpdateSeconds = 0.05
-local knMinCycle, knMaxCycle = 0.25, 10
+local knMinCycle, knMaxCycle = 0.5, 10 -- no faster: more than three flashes a second can trigger seizures
 
 local kstrSetVar = "spell.telegraphColorSet"
 local knCustom2 = 5 -- GameLib.TelegraphColorSet.Custom2
