@@ -6,6 +6,8 @@ Creature attacks, player attacks, and enemy heals and buffs each have their own 
 creature attacks can run through the rainbow while heals fade between two colors you pick. Your own telegraphs and your
 allies' keep their normal colors.
 
+![The settings window on the Two colors tab, with its two color pickers](images/two-colors.png)
+
 ## Install
 
 1. Download this repository (**Code > Download ZIP**) and unpack it.
@@ -31,6 +33,12 @@ Type `/telr` or `/telerainbow` to open the settings.
 - **Cycle time:** how long one round of colors takes, for all types.
 - **Opacity:** the fill and outline of creature and player attacks. The game has one setting for both.
 - **Color:** the vividness, or the two colors. *Use for all types* copies the style and colors to the other types.
+
+| Rainbow | Random |
+|---------|--------|
+| ![The Rainbow tab](images/rainbow.png) | ![The Random tab](images/random.png) |
+
+### Commands
 
 | Command | What it does |
 |---------|--------------|
