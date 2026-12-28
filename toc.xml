@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Addon Name="TelegraphRainbow" Version="1.3.1" APIVersion="16" Author="TheResinger" Description="Enemy telegraphs keep changing color. /telerainbow or /telr opens the settings.">
+<Addon Name="TelegraphRainbow" Version="1.3.2" APIVersion="16" Author="TheResinger" Description="Enemy telegraphs keep changing color. /telerainbow or /telr opens the settings.">
     <Script Name="TelegraphRainbow.lua"/>
     <Form Name="TelegraphRainbow.xml"/>
 </Addon>

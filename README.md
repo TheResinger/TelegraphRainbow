@@ -44,7 +44,7 @@ Type `/telr` or `/telerainbow` to open the settings.
 |---------|--------------|
 | `/telr` | Opens or closes the settings |
 | `/telr on` or `/telr off` | Turns the addon on or off |
-| `/telr speed <seconds>` | Sets the cycle time, from 2 to 60 |
+| `/telr speed <seconds>` | Sets the cycle time, from 0.25 to 10 |
 
 `/telerainbow` is the same command with its full name, so `/telerainbow on` and the rest work too.
 

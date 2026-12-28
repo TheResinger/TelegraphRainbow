@@ -12,7 +12,7 @@
 --
 --   /telerainbow              opens or closes the settings window
 --   /telerainbow on | off
---   /telerainbow speed <n>    seconds for one cycle (2 to 60)
+--   /telerainbow speed <n>    seconds for one cycle (0.25 to 10)
 --   /telr                     the same command, shorter
 -----------------------------------------------------------------------------------------------
 
@@ -24,7 +24,7 @@ require "Window"
 local TelegraphRainbow = {}
 
 local knUpdateSeconds = 0.05
-local knMinCycle, knMaxCycle = 2, 60
+local knMinCycle, knMaxCycle = 0.25, 10
 
 local kstrSetVar = "spell.telegraphColorSet"
 local knCustom2 = 5 -- GameLib.TelegraphColorSet.Custom2
@@ -34,7 +34,7 @@ local ktSetNames = { [0] = "Default", "Deuteranopia", "Protanopia", "Tritanopia"
 -- own opacities are used till then. tTypes has a copy of ktTypeDefaults for each of ktTypes.
 local ktDefaults = {
 	bEnabled = true,
-	nCycle = 6,           -- seconds
+	nCycle = 2,           -- seconds
 }
 local ktTypeDefaults = {
 	bOn = true,
@@ -400,7 +400,7 @@ local ktTabs = { StyleRainbow = "Rainbow", StyleTwo = "Two", StyleRandom = "Rand
 local ktRows = { WhichNPC = "NPC", WhichPlayer = "Player", WhichHelp = "Help" }
 local ktStrips = { PreviewNPC = "NPC", PreviewPlayer = "Player", PreviewHelp = "Help" }
 local ktSliders = {
-	SpeedRow   = { strSetting = "nCycle", nMin = knMinCycle, nMax = knMaxCycle, nStep = 1, strUnit = " s" },
+	SpeedRow   = { strSetting = "nCycle", nMin = knMinCycle, nMax = knMaxCycle, nStep = 0.25, strUnit = " s" },
 	VividRow   = { strSetting = "nVivid", bOfType = true, nMin = 0, nMax = 100, nStep = 5, strUnit = "%" },
 	FillRow    = { strSetting = "nFill", nMin = 0, nMax = 100, nStep = 5, strUnit = "%", strOpacity = "fill" },
 	OutlineRow = { strSetting = "nOutline", nMin = 0, nMax = 100, nStep = 5, strUnit = "%", strOpacity = "outline" },
@@ -755,7 +755,8 @@ function TelegraphRainbow:OnSlashCommand(strCommand, strArgs)
 		self:ShowSettings()
 		Print("TelegraphRainbow: one cycle now takes " .. self.tSettings.nCycle .. " s.")
 	elseif strVerb == "speed" then
-		Print("TelegraphRainbow: one cycle takes " .. self.tSettings.nCycle .. " s. /telerainbow speed <2-60> changes it.")
+		Print("TelegraphRainbow: one cycle takes " .. self.tSettings.nCycle .. " s. /telr speed <"
+			.. knMinCycle .. "-" .. knMaxCycle .. "> changes it.")
 	else
 		Print("TelegraphRainbow: /telerainbow or /telr opens the settings. Also: on, off, speed <seconds>")
 	end
