@@ -1,4 +1,4 @@
-# TelegraphRainbow
+# <img src="images/icon.png" alt="" width="48" align="center"> TelegraphRainbow
 
 A WildStar addon that makes enemy telegraphs keep changing color.
 
